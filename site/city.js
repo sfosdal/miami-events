@@ -146,7 +146,7 @@
       cssVar: '--v-loandepot',
       color: '#c086ea',
       url: 'https://www.mlb.com/marlins/ballpark/events',
-      icon: 'marks/venues/mlb.com.png',
+      icon: 'marks/venues/marlins.png',
       tm: { id: 'KovZpZAId1JA', match: 'loandepot', fallbackUrl: 'https://www.mlb.com/marlins/ballpark/events', exclude: /parking|suite|^(stadium|arena|ballpark|venue) tours?\b|behind.the.scenes tours?|hotel package/i },
       alias: /loandepot park|marlins park/i,
     },
