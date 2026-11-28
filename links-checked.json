@@ -16,7 +16,6 @@
   "https://on.fgtix.com/trk/DDCK": "2026-11-26",
   "https://www.amerantbankarena.com/": "2026-11-26",
   "https://www.amerantbankarena.com/events": "2026-11-26",
-  "https://www.amerantbankarena.com/events/detail/popcaan-nye-2026": "2026-11-25",
   "https://www.arshtcenter.org/calendar/": "2026-11-26",
   "https://www.bayfrontparkmiami.com/events/": "2026-11-26",
   "https://www.bayfrontparkmiami.com/events/moc-holiday-boat-parade": "2026-11-27",
@@ -28,17 +27,19 @@
   "https://www.fillmoremb.com/": "2026-11-26",
   "https://www.hardrockstadium.com/events/": "2026-11-26",
   "https://www.intermiamicf.com/nu-stadium/": "2026-11-26",
-  "https://www.jointherevolution.net/concerts/": "2026-11-25",
-  "https://www.jointherevolution.net/concerts/fang-club-presents-the-4th-annual-vampyre-ball/": "2026-11-25",
-  "https://www.jointherevolution.net/concerts/twista-and-bizzy-bone/": "2026-11-26",
+  "https://www.jointherevolution.net/concerts/": "2026-11-28",
+  "https://www.jointherevolution.net/concerts/fang-club-presents-the-4th-annual-vampyre-ball/": "2026-11-28",
+  "https://www.jointherevolution.net/concerts/new-years-eve-2026-at-revolution-stache/": "2026-11-28",
   "https://www.jolenesoundroom.com/miami/": "2026-11-26",
   "https://www.kaseyacenter.com/events": "2026-11-26",
   "https://www.kaseyacenter.com/events/detail/america-business-forum-1": "2026-11-26",
+  "https://www.kaseyacenter.com/events/detail/cleveland-cavaliers-vs-miami-heat-27": "2026-11-28",
   "https://www.m2miami.com/": "2026-11-26",
   "https://www.pompanobeacharts.org/events/joe-russos-almost-dead": "2026-11-26",
   "https://www.pompanobeacharts.org/pompano-beach-amphitheater": "2026-11-26",
   "https://www.theamppompano.org/": "2026-11-26",
-  "https://www.thetripmiami.com": "2026-11-26"
+  "https://www.thetripmiami.com": "2026-11-26",
+  "https://www.watscocenter.com/events": "2026-11-28"
  },
  "guard": {
   "http://www.factorytown.com": "2026-11-27",
@@ -73,6 +74,7 @@
   "https://www.nba.com/heat/schedule": "2026-11-27",
   "https://www.nhl.com/panthers/schedule": "2026-11-27",
   "https://www.pompanobeacharts.org/pompano-beach-amphitheater": "2026-11-27",
+  "https://www.theamppompano.org/": "2026-11-28",
   "https://www.thetripmiami.com": "2026-11-27",
   "https://zeyzeymiami.com/": "2026-11-27"
  }

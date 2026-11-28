@@ -3724,6 +3724,195 @@
    "time": "22:00",
    "url": "https://dice.fm/event/6aecad8e4f38a6000158d762",
    "type": "concert"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-11-27",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/cirque-dreams-holidaze-ft-lauderdale-florida-11-27-2026/event/0D0064D79D0A69E1",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T00:47:21.928Z",
+    "from": 39
+   }
+  },
+  {
+   "venue": "Revolution Live",
+   "title": "Slaughter To Prevail: North America 2026 Leg 2",
+   "date": "2026-11-27",
+   "time": "19:30",
+   "url": "https://www.jointherevolution.net/concerts/slaughter-to-prevail/",
+   "type": "concert"
+  },
+  {
+   "venue": "South Beach Brewing Company",
+   "title": "Sillies on South Beach Comedy Show",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b030908f8420a0001fec6c8",
+   "end": "21:30",
+   "type": "concert"
+  },
+  {
+   "venue": "The Fillmore Miami Beach",
+   "title": "Trippie Redd - The Non-disclosure Agreement Tour",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/trippie-redd-the-nondisclosure-agreement-tour-miami-beach-florida-11-27-2026/event/0D006532A2778E49",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T00:47:45.254Z",
+    "from": 119.75
+   }
+  },
+  {
+   "venue": "Watsco Center",
+   "title": "El Gran Combo",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/el-gran-combo-coral-gables-florida-11-27-2026/event/0D0064FE04A2C17A",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T00:48:05.277Z",
+    "from": 49.65
+   }
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "Marcello Hernández",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/marcello-hernandez-hollywood-florida-11-27-2026/event/0D0064E8EAB319BB",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Upside",
+   "title": "Giorgio Stefano",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6ae26c7a1975e10001ad254a",
+   "type": "concert"
+  },
+  {
+   "venue": "Sable",
+   "title": "MOJI: Riva Starr, Peace Control, & Special Guest",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b049eb5fb98390001620451",
+   "type": "concert"
+  },
+  {
+   "venue": "Boho House",
+   "title": "Ravers Club’s 2nd Anniversary",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6ae0ef377a0410000145d471",
+   "type": "concert"
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Sander Kleinenberg [Armada Music]",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aabf7a1a39fdf0001005e00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kemistry",
+   "title": "SPACE 92",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aaae809e78bd300017554b1",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Generous B Presents",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aea70fe16528500017b9334",
+   "type": "concert"
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "Back Alley ft. Pagano",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ad6f9f7d7bd9b00013dae35",
+   "type": "concert"
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "Black Weekend Pass ft. Pagano | Tom Stephan",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af19fc07b110700015cf76d",
+   "type": "concert"
+  },
+  {
+   "venue": "South Beach Brewing Company",
+   "title": "Sillies on South Beach Comedy Show",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ac3227c2aefc50001a99b4d",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Edge",
+   "title": "Lightleak & Rello @ Edge",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b046c32d0eea6000160a8f5",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Teletech",
+   "date": "2026-11-27",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6ab17e0bf1fdd8000191620e",
+   "type": "concert"
+  },
+  {
+   "venue": "Queen Miami Beach",
+   "title": "La Voute Pop up",
+   "date": "2026-11-27",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6ae4dd53401d760001f8ce56",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "INSULATE: George Smeddles",
+   "date": "2026-11-27",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6abe821acf1f4100010d2096",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Rumble In The Jungle: Nikki Nair + Nanoos",
+   "date": "2026-11-27",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6abbe1d7214d4c0001006f40",
+   "type": "concert"
+  },
+  {
+   "venue": "The Trip",
+   "title": "Merzzy + Andy Lotti",
+   "date": "2026-11-27",
+   "time": "23:45",
+   "url": "https://dice.fm/event/6b0593cb9de4660001472716",
+   "type": "concert"
   }
  ]
 }
