@@ -3913,6 +3913,208 @@
    "time": "23:45",
    "url": "https://dice.fm/event/6b0593cb9de4660001472716",
    "type": "concert"
+  },
+  {
+   "venue": "Hard Rock Stadium",
+   "title": "Miami Hurricanes vs Boston College Eagles",
+   "date": "2026-11-28",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/miami-hurricanes-vs-boston-college-eagles-miami-florida-11-28-2026/event/0D0064FCBFBC6F2E",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T01:02:31.289Z",
+    "from": 59.7
+   }
+  },
+  {
+   "venue": "Pitbull Stadium",
+   "title": "Florida International Panthers Football vs. Sam Houston State Bearkats Football",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://fiusports.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-11-28",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/cirque-dreams-holidaze-ft-lauderdale-florida-11-28-2026/event/0D0064D79D0E69EC",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T01:02:51.481Z",
+    "from": 39
+   }
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "Florida Panthers vs. Tampa Bay Lightning",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.amerantbankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SCRIPPS"
+    ]
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/cirque-dreams-holidaze-ft-lauderdale-florida-11-28-2026/event/0D0064D79D136A02",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T01:03:11.581Z",
+    "from": 39
+   }
+  },
+  {
+   "venue": "Upper East Side Hangout",
+   "title": "Bingo Night",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aea3ac75c15a40001b33c7e",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "Marcello Hernández",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/marcello-hernandez-hollywood-florida-11-28-2026/event/0D0064E8EA53187B",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Men Who Dance",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/men-who-dance-ft-lauderdale-florida-11-28-2026/event/0D0064D79A0F6495",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T01:03:51.695Z",
+    "from": 41.3
+   }
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "Black Party - Underworld Ft. Tom Stephan",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6ad70497006b2b000171b473",
+   "type": "concert"
+  },
+  {
+   "venue": "Upside",
+   "title": "Simon Vuarambon",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6adfdf4e862b6a000170b234",
+   "type": "concert"
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Raw Main [All Day I Dream / Lost Mircale]",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aad2185a11a9d0001a49c9f",
+   "type": "concert"
+  },
+  {
+   "venue": "Kemistry",
+   "title": "Space Wizard",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6a60e813170f000001bd0743",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Ryan Elliott & Danny Daze",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6a6bc6a9f6f43900015dbfd4",
+   "type": "concert"
+  },
+  {
+   "venue": "Sable",
+   "title": "Tchami + Ferno",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ad12ac696c5ae0001388314",
+   "type": "concert"
+  },
+  {
+   "venue": "Edge",
+   "title": "Eren, Abuekev, Tiffany Romero, Goa '98, Santelises",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af60da5153c1d000115d70d",
+   "type": "concert"
+  },
+  {
+   "venue": "Paraíso Estéreo",
+   "title": "Unconditional Thanksgiving",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b00eb37f8420a00016bc5e1",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Two & Half Cats",
+   "date": "2026-11-28",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6a8f2332f7d5af0001278253",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Bag Raiders",
+   "date": "2026-11-28",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6a8f45d3417eef0001651264",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Ritmo Celestial",
+   "date": "2026-11-28",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6abbe310b2412f00017024b3",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "The Trip",
+   "title": "Otto, Ramonis, Niasi b2b Tai Castro",
+   "date": "2026-11-28",
+   "time": "23:45",
+   "url": "https://dice.fm/event/6b05910d558ad50001d5b48c",
+   "type": "concert"
   }
  ]
 }
