@@ -4115,6 +4115,160 @@
    "time": "23:45",
    "url": "https://dice.fm/event/6b05910d558ad50001d5b48c",
    "type": "concert"
+  },
+  {
+   "venue": "Hard Rock Stadium",
+   "title": "Miami Dolphins v New York Jets",
+   "date": "2026-11-29",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/miami-dolphins-v-new-york-jets-miami-florida-11-29-2026/event/0D00646CE5801359",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CBS"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:24:20.816Z",
+    "from": 47.97
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Watsco Center",
+   "title": "Miami Hurricanes Women's Basketball vs. UAPB Golden Lions",
+   "date": "2026-11-29",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/miami-hurricanes-womens-basketball-vs-uapb-coral-gables-florida-11-29-2026/event/0D0065376D462A12",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:24:40.881Z",
+    "from": 5.75
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Cirque Dreams Holidaze",
+   "date": "2026-11-29",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/cirque-dreams-holidaze-ft-lauderdale-florida-11-29-2026/event/0D0064D79D176A0E",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:25:01.086Z",
+    "from": 39
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Men Who Dance",
+   "date": "2026-11-29",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/men-who-dance-ft-lauderdale-florida-11-29-2026/event/0D0064D79A136499",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:25:21.227Z",
+    "from": 41.3
+   }
+  },
+  {
+   "venue": "Upside",
+   "title": "Sundance with Massane",
+   "date": "2026-11-29",
+   "time": "16:00",
+   "url": "https://dice.fm/event/6afefb368be87e00018a735e",
+   "type": "concert"
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "Marcello Hernández",
+   "date": "2026-11-29",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/marcello-hernandez-hollywood-florida-11-29-2026/event/0D0064EEBA58B529",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-19T21:41:07.070Z",
+    "from": 250.8
+   }
+  },
+  {
+   "venue": "Revolution Live",
+   "title": "Pi’erre Bourne",
+   "date": "2026-11-29",
+   "time": "19:00",
+   "url": "https://www.jointherevolution.net/concerts/pierre-bourne/",
+   "type": "concert"
+  },
+  {
+   "venue": "Revolution Live",
+   "title": "Pi'erre Bourne",
+   "date": "2026-11-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/pierre-bourne-ft-lauderdale-florida-11-29-2026/event/0D00654DD0DEA614",
+   "type": "concert",
+   "tickets": {
+    "box": 276,
+    "resale": 1,
+    "checked": "2026-11-25T00:25:44.204Z",
+    "from": 25
+   }
+  },
+  {
+   "venue": "Aire",
+   "title": "Oldy Ochoa, Bebbo & More",
+   "date": "2026-11-29",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6a70e37e6c405f00012382ae",
+   "type": "concert"
+  },
+  {
+   "venue": "The Fillmore Miami Beach",
+   "title": "Aitana",
+   "date": "2026-11-29",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/aitana-miami-beach-florida-11-29-2026/event/0D006483D0681507",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:26:04.281Z",
+    "from": 109.25
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "PIGBALL ft. Trevor Oldroyd",
+   "date": "2026-11-29",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af198157b11070001720e3f",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Ale De Tuglie + Ammo Avenue",
+   "date": "2026-11-29",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6abe8450c57ae3000126d8c3",
+   "type": "concert"
+  },
+  {
+   "venue": "The Trip",
+   "title": "Mati Alfonso & Gioov",
+   "date": "2026-11-29",
+   "time": "23:45",
+   "url": "https://dice.fm/event/6b09fc30ffd0de0001d5375b",
+   "type": "concert"
   }
  ]
 }
