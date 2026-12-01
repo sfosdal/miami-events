@@ -4269,6 +4269,48 @@
    "time": "23:45",
    "url": "https://dice.fm/event/6b09fc30ffd0de0001d5375b",
    "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Jolene Basel Pass 26",
+   "date": "2026-11-30",
+   "time": "00:00",
+   "url": "https://dice.fm/event/6ab44d3879b6750001a8fb66",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Rathskeller",
+   "title": "Bingo @ The Rathskeller",
+   "date": "2026-11-30",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6aea26d185f24b0001a5b5a6",
+   "end": "20:00",
+   "type": "concert"
+  },
+  {
+   "venue": "M2",
+   "title": "Industry Sessions",
+   "date": "2026-11-30",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6abfb4dec5cc8400019989b7",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Basel: Seth Troxler",
+   "date": "2026-11-30",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ab44b4b28d5d90001e98039",
+   "type": "concert"
+  },
+  {
+   "venue": "The Trip",
+   "title": "Miami Art Week Pass",
+   "date": "2026-11-30",
+   "time": "23:45",
+   "url": "https://dice.fm/event/6b0097937ecbbf00015242c6",
+   "type": "concert"
   }
  ]
 }
