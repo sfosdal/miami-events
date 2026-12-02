@@ -4311,6 +4311,69 @@
    "time": "23:45",
    "url": "https://dice.fm/event/6b0097937ecbbf00015242c6",
    "type": "concert"
+  },
+  {
+   "venue": "FPL Solar Amphitheater",
+   "title": "Shoreline Cleanup",
+   "date": "2026-12-01",
+   "time": "16:00",
+   "url": "https://www.bayfrontparkmiami.com/events/shoreline-cleanup",
+   "type": "concert"
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Miami HEAT vs. Atlanta Hawks (Harry Potter Night)",
+   "date": "2026-12-01",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/miami-heat-vs-atlanta-hawks-harry-miami-florida-12-01-2026/event/0D00650C8E983B49",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:35:39.078Z",
+    "from": 27
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Harry Potter Night - House Hat (HEAT vs. Hawks)",
+   "date": "2026-12-01",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/harry-potter-night-house-hat-heat-miami-florida-12-01-2026/event/0D00657EDB39C6E6"
+  },
+  {
+   "venue": "Sable",
+   "title": "Late Groove Basel: Ale De Tuglie + AMBRXSE",
+   "date": "2026-12-01",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6af2007b99c78600015f18e1",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Basel: Paco Osuna, Priku, Lousy Lover & Jonny From Space",
+   "date": "2026-12-01",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ab442b0fb764f0001259171",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Space Basel Pass 2026",
+   "date": "2026-12-01",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6a94a49f01e9ea000155b728",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Prophecy (Space Basel 2026)",
+   "date": "2026-12-01",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6a99cb73538ad500019a2ce3",
+   "type": "concert"
   }
  ]
 }
