@@ -4374,6 +4374,164 @@
    "time": "23:00",
    "url": "https://dice.fm/event/6a99cb73538ad500019a2ce3",
    "type": "concert"
+  },
+  {
+   "venue": "NU Stadium",
+   "title": "MLS Cup Playoffs Game 3 - Inter Miami CF vs Columbus Crew",
+   "date": "2026-12-02",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/mls-cup-playoffs-game-3-inter-miami-florida-12-02-2026/event/0D0065508B774114",
+   "type": "sports",
+   "status": "cancelled",
+   "statusSince": "2026-11-28T17:19:36.354Z"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Gold Coast Jazz: The Hot Sardines",
+   "date": "2026-12-02",
+   "time": "19:45:00",
+   "url": "https://www.ticketmaster.com/gold-coast-jazz-the-hot-sardines-ft-lauderdale-florida-12-02-2026/event/0D0064E2A49F6057",
+   "type": "concert"
+  },
+  {
+   "venue": "Little River Studios",
+   "title": "unKommon Art Week 2026 | 4-Day Pass",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6a4bf91b365bad0001317ed4",
+   "type": "concert"
+  },
+  {
+   "venue": "Little River Studios",
+   "title": "Guy Gerber Rumors | Miami Art Week 2026",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6a867dae2edeb20001249e76",
+   "type": "concert"
+  },
+  {
+   "venue": "The Sylvester",
+   "title": "Melo: Timeless Music Classics (Art Basel Edition)",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b0d7729f6645f000125457e",
+   "type": "concert"
+  },
+  {
+   "venue": "Upside",
+   "title": "PLEASURES x Upside - Art Week Edition",
+   "date": "2026-12-02",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b009a4cbafb90000147ce94",
+   "type": "concert"
+  },
+  {
+   "venue": "Sable",
+   "title": "Tehmplo: Dixon + Jimi Jules",
+   "date": "2026-12-02",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6aeb67b886dc220001c8a05e",
+   "type": "concert"
+  },
+  {
+   "venue": "Aire",
+   "title": "Art Basel: T-Puse (Ursul, Maccabi House), Oozzaa",
+   "date": "2026-12-02",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6af2b2aedbec6c000121e577",
+   "type": "concert"
+  },
+  {
+   "venue": "Watsco Center",
+   "title": "Miami Hurricanes Men's Basketball vs. Alabama Crimson Tide",
+   "date": "2026-12-02",
+   "time": "21:15:00",
+   "url": "https://www.ticketmaster.com/miami-hurricanes-mens-basketball-vs-alabama-coral-gables-florida-12-02-2026/event/0D0065478FB84A0B",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:40:15.632Z",
+    "from": 11.5
+   }
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Do Not Sit On Art Week 4 Day Pass",
+   "date": "2026-12-02",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aecaf9a32ec5b0001ef03e5",
+   "type": "concert"
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Deron [Defected / Armada] : Do Not Sit on Art Week",
+   "date": "2026-12-02",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aa7285f37f6290001a15b51",
+   "type": "concert"
+  },
+  {
+   "venue": "Factory Town",
+   "title": "Factory Basel 2026 (5-Day Pass)",
+   "date": "2026-12-02",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aaafb88d2cb540001cdd853",
+   "type": "concert"
+  },
+  {
+   "venue": "Factory Town",
+   "title": "Factory Basel 2026 (Wednesday Pass)",
+   "date": "2026-12-02",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ac6b477b79982000164dae2",
+   "type": "concert"
+  },
+  {
+   "venue": "Factory Town",
+   "title": "Factory Basel 2026 (Week Pass)",
+   "date": "2026-12-02",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aaafb88d2cb540001cdd853",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Basel: Benny Benassi (Italo Disco Set)",
+   "date": "2026-12-02",
+   "time": "22:15",
+   "url": "https://dice.fm/event/6ab443f8697fd600018d79bd",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Beltools (Space Basel 2026)",
+   "date": "2026-12-02",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6a9b238f5dc5920001747583",
+   "type": "concert"
+  },
+  {
+   "venue": "Queen Miami Beach",
+   "title": "WhoMadeWho ( Hybrid DJ Set )",
+   "date": "2026-12-02",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6ae8fb013239e70001ba3758",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "PRISMA Showcase (Floyd Basel 2026)",
+   "date": "2026-12-02",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aa05e5de8caab0001795dc7",
+   "type": "concert"
   }
  ]
 }
