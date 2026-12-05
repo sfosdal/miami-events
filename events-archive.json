@@ -4725,6 +4725,239 @@
    "time": "23:45",
    "url": "https://dice.fm/event/6afdeaa4c79cbc0001ba4392",
    "type": "concert"
+  },
+  {
+   "venue": "James L. Knight Center",
+   "title": "PPL Miami - The Finals - Quarterfinals",
+   "date": "2026-12-04",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/ppl-miami-the-finals-quarterfinals-miami-florida-12-04-2026/event/0D006547E528FAA7",
+   "type": "sports"
+  },
+  {
+   "venue": "Novotel Miami Brickell",
+   "title": "Brickell's Official: Art Basel Pool Party",
+   "date": "2026-12-04",
+   "time": "13:00",
+   "url": "https://dice.fm/event/6aeb30dddfdf300001421938",
+   "type": "concert"
+  },
+  {
+   "venue": "Tomorrowland",
+   "title": "Amazoul Basel",
+   "date": "2026-12-04",
+   "time": "15:00",
+   "url": "https://dice.fm/event/6ae3e05d1f749d0001b2177b",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Watson Island Park",
+   "title": "unKommon Events & Framework present: ANOTR",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "url": "https://dice.fm/event/6a727cbb17f22e000199cc24",
+   "end": "23:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Watson Island Park",
+   "title": "unKommon Events & Framework present: Two-Day Pass",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "url": "https://dice.fm/event/6ac3daade90267000192ea41",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Watsco Center",
+   "title": "Rumble in Miami: Garcia vs. Provodnikov",
+   "date": "2026-12-04",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/rumble-in-miami-garcia-vs-provodnikov-coral-gables-florida-12-04-2026/event/0D006553EEFB1715",
+   "type": "sports",
+   "status": "cancelled",
+   "statusSince": "2026-11-11T17:20:18.526Z"
+  },
+  {
+   "venue": "Revolution Live",
+   "title": "Up Next Music Fest 2026",
+   "date": "2026-12-04",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/up-next-music-fest-2026-ft-lauderdale-florida-12-04-2026/event/0D00650AC4916CB4",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Hialeah Park Casino",
+   "title": "Iii Points Basel: Kaytranada + Yung Lean + Arca (DJ Set) + Shygirl",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ac801906fe8ec00015a0cc6",
+   "type": "concert"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Elf Jr",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/elf-jr-ft-lauderdale-florida-12-04-2026/event/0D00653696704FE7",
+   "type": "arts"
+  },
+  {
+   "venue": "South Beach Brewing Company",
+   "title": "Sillies on South Beach Comedy Show",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aa9bb9da4690400017a5530",
+   "end": "22:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Little River Studios",
+   "title": "Bedouin Presents SAGA | Miami Art Week 2026",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6a72c6442913d00001db8cd9",
+   "type": "concert"
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "RAWAYANA - ¿Dónde es el after? World Tour",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/rawayana-donde-es-el-after-world-miami-florida-12-04-2026/event/0D006546D560E203",
+   "type": "concert"
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "Menudo 50",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/menudo-50-hollywood-florida-12-04-2026/event/0D0064CBD319F076",
+   "type": "concert"
+  },
+  {
+   "venue": "Upside",
+   "title": "Kyle Walker - Art Basel",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6af4578e5739fd0001b38a33",
+   "type": "concert"
+  },
+  {
+   "venue": "Sable",
+   "title": "Sable Basel: Gorgon City + Disco Dom",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6aea5c581652850001739433",
+   "type": "concert"
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Patrice Baumel : Do Not Sit on Art Week",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aa80170c9750400019b720c",
+   "type": "concert"
+  },
+  {
+   "venue": "Kemistry",
+   "title": "Infekt: Cyclops Cove AFTER-PARTY",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af2f69141e87c00011c30d5",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Basel: SlapFunk",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ab44533af1ad900014f7295",
+   "type": "concert"
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "MANIFEST ft. Danny Verde",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b0614f35628a400013318e3",
+   "type": "concert"
+  },
+  {
+   "venue": "South Beach Brewing Company",
+   "title": "Sillies on South Beach Comedy Show",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ac3227f2aefc50001cc7f2c",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Factory Town",
+   "title": "Factory Basel 2026 (Friday Pass)",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ac6bc67f132910001aa91b9",
+   "type": "concert"
+  },
+  {
+   "venue": "M2",
+   "title": "Art Basel: Sander van Doorn",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af25e1295b1fa0001131da3",
+   "type": "concert"
+  },
+  {
+   "venue": "Edge",
+   "title": "Art Basel: Lee Foss, Vito (UK), Andrea Quintero",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af26cccdbec6c0001db25e5",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Music On (Space Basel)",
+   "date": "2026-12-04",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aa19424a8735500017d3f72",
+   "type": "concert"
+  },
+  {
+   "venue": "Queen Miami Beach",
+   "title": "Baron / Nomis",
+   "date": "2026-12-04",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6b062db7f11957000139c8ce",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Ciao Melódie! (Floyd Basel 2026)",
+   "date": "2026-12-04",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aa05ff479036d0001a67b91",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Shygirl presents Club Shy (Ground Basel 2026)",
+   "date": "2026-12-04",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6ae8e7149ac9250001d6d2bc",
+   "type": "concert"
+  },
+  {
+   "venue": "The Trip",
+   "title": "Baron (FR) & Ian Kaizen ( Art Week )",
+   "date": "2026-12-04",
+   "time": "23:45",
+   "url": "https://dice.fm/event/6afdea6fc79cbc0001a26152",
+   "type": "concert"
   }
  ]
 }
