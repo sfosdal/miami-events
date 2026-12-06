@@ -4958,6 +4958,321 @@
    "time": "23:45",
    "url": "https://dice.fm/event/6afdea6fc79cbc0001a26152",
    "type": "concert"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Sensory-Inclusive: Elf Jr.",
+   "date": "2026-12-05",
+   "time": "10:30:00",
+   "url": "https://www.ticketmaster.com/sensoryinclusive-elf-jr-ft-lauderdale-florida-12-05-2026/event/0D0064D0BCFD77B4",
+   "type": "arts"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Elf Jr",
+   "date": "2026-12-05",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/elf-jr-ft-lauderdale-florida-12-05-2026/event/0D00653696764FF3",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:08:24.266Z",
+    "from": 29.5
+   }
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "Panthers Skating Academy Annual Holiday Show: Phoenix Rising: Fire on Ice",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.amerantbankarena.com/"
+  },
+  {
+   "venue": "Watson Island Park",
+   "title": "Framework & unKommon Events present: Adriatique B2B Cloonee",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "url": "https://dice.fm/event/6a88894b6c92660001d18203",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Boho House",
+   "title": "Intriga x Boho House: Art Basel day party Vol. 6",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "url": "https://dice.fm/event/6afa89fb43605700015690f1",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "James L. Knight Center",
+   "title": "PPL Miami - The Finals - Semifinals",
+   "date": "2026-12-05",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/ppl-miami-the-finals-semifinals-miami-florida-12-05-2026/event/0D006548C2BCEB80",
+   "type": "sports",
+   "tickets": {
+    "box": 436,
+    "resale": 0,
+    "checked": "2026-12-02T01:08:27.234Z",
+    "from": 52
+   }
+  },
+  {
+   "venue": "Hialeah Park Casino",
+   "title": "III Points Basel: Michael Bibi's One Life",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6a8f27294e91e500019ae502",
+   "type": "concert"
+  },
+  {
+   "venue": "73 West Flagler Street",
+   "title": "Club Space Presents: Adam Port Open Air",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6adfcbfa8be473000133cd73",
+   "type": "concert"
+  },
+  {
+   "venue": "73 West Flagler Street",
+   "title": "Courthouse Pass: Adam Port + Golfos",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6b070e72d8a340000194766e",
+   "type": "concert"
+  },
+  {
+   "venue": "Watsco Center",
+   "title": "Miami Hurricanes Men's Basketball vs. Stetson Hatters",
+   "date": "2026-12-05",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/miami-hurricanes-mens-basketball-vs-stetson-coral-gables-florida-12-05-2026/event/0D0065478FBA4A13",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ACC Network"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:08:47.398Z",
+    "from": 11.5
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Elf Jr",
+   "date": "2026-12-05",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/elf-jr-ft-lauderdale-florida-12-05-2026/event/0D006536967D4FF9",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:09:07.577Z",
+    "from": 29.5
+   }
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Boho Experience : Do Not Sit on Art Week",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6aae92124c55e1000198df1c",
+   "type": "concert"
+  },
+  {
+   "venue": "Kemistry",
+   "title": "ONYX",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6af4f399f0373b00013f8c8f",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Hard Rock Stadium",
+   "title": "The R&B Tour - Starring Usher Raymond & Chris Brown",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-rb-tour-starring-usher-raymond-miami-florida-12-05-2026/event/0D00648DDB9EC91E",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:09:27.682Z",
+    "from": 63.96
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Broward Center",
+   "title": "SOTA : Jennifer Holliday, Deborah Cox, Jordin Sparks and Myles Frost",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/sota-jennifer-holliday-deborah-cox-jordin-ft-lauderdale-florida-12-05-2026/event/0D0064B5BFA4BF26",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:09:51.459Z",
+    "from": 69.62
+   }
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "RAWAYANA - ¿Dónde es el after? World Tour",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/rawayana-donde-es-el-after-world-miami-florida-12-05-2026/event/0D00646CAA719BDC",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:10:11.485Z",
+    "from": 119.34
+   }
+  },
+  {
+   "venue": "The Fillmore Miami Beach",
+   "title": "Willy Chirino & Lissette Navidad en Familia",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/willy-chirino-lissette-navidad-en-familia-miami-beach-florida-12-05-2026/event/0D0064C4D94E447E",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-25T09:15:31.956Z"
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "Silvestre Dangond - El Baile de Todos",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-hollywood-florida-12-05-2026/event/0D006504CC766EF5",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:10:51.767Z",
+    "from": 72.19
+   }
+  },
+  {
+   "venue": "Upside",
+   "title": "Me N Ü - Art Basel",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6af457d65739fd00013bf4a8",
+   "type": "concert"
+  },
+  {
+   "venue": "Little River Studios",
+   "title": "unKommon Art Week: Adriatique After-Party",
+   "date": "2026-12-05",
+   "time": "21:30",
+   "url": "https://dice.fm/event/6afba08d1d61400001da0dac",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Basel: Francis Mercier",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ab446f49e8bcf0001f96b29",
+   "type": "concert"
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "DEPRAVITY ft. Jace M",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b0615f5da1f6d000158158a",
+   "type": "concert"
+  },
+  {
+   "venue": "Sable",
+   "title": "Sable Basel: Mathame, Linska, DREYA V, + Product Pluto",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aea67f353eca8000130ad95",
+   "type": "concert"
+  },
+  {
+   "venue": "Factory Town",
+   "title": "Circoloco Miami (Factory Basel 2026)",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aa82e05fcb1030001a9cd65",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Edge",
+   "title": "Art Basel: Pendulum by Steve Lawler",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af3a37af16e8f000137edeb",
+   "type": "concert"
+  },
+  {
+   "venue": "Boho House",
+   "title": "Turkish House Experience",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b0f20ea2f31cd00013b8ec5",
+   "type": "concert"
+  },
+  {
+   "venue": "Kemistry",
+   "title": "Funtcase: Cyclops Cove AFTER-PARTY",
+   "date": "2026-12-05",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6af2fa5348bd3f00015b723a",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Solomun (Space Basel 2026)",
+   "date": "2026-12-05",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6ace5fff2f9e660001e2b288",
+   "type": "concert"
+  },
+  {
+   "venue": "Queen Miami Beach",
+   "title": "Orlinsky",
+   "date": "2026-12-05",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6b062d8e61b2df0001c0cae2",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Obskür Presents: The System (Floyd Basel 2026)",
+   "date": "2026-12-05",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aa06694dcd56d0001733719",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "NTS Miami: B0YG1RL, Debit, Mechatok, New York + More (Ground Basel 2026)",
+   "date": "2026-12-05",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6ae8e7649ac9250001b75f9d",
+   "type": "concert"
+  },
+  {
+   "venue": "The Trip",
+   "title": "Roa • Tríp — The Trip 5th Anniversary",
+   "date": "2026-12-05",
+   "time": "23:45",
+   "url": "https://dice.fm/event/6b0ecc232656dc000170e642",
+   "type": "concert"
   }
  ]
 }
