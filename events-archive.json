@@ -5273,6 +5273,172 @@
    "time": "23:45",
    "url": "https://dice.fm/event/6b0ecc232656dc000170e642",
    "type": "concert"
+  },
+  {
+   "venue": "James L. Knight Center",
+   "title": "PPL Miami - The Finals - Championship Day",
+   "date": "2026-12-06",
+   "time": "09:00:00",
+   "url": "https://www.ticketmaster.com/ppl-miami-the-finals-championship-day-miami-florida-12-06-2026/event/0D006548C4B7EFAE",
+   "type": "sports",
+   "tickets": {
+    "box": 383,
+    "resale": 1,
+    "checked": "2026-12-02T01:25:06.759Z",
+    "from": 114.5
+   }
+  },
+  {
+   "venue": "Watsco Center",
+   "title": "Miami Hurricanes Women's Basketball vs. Stony Brook Seawolves",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/miami-hurricanes-womens-basketball-vs-stony-coral-gables-florida-12-06-2026/event/0D0065376D482A14",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:25:26.852Z",
+    "from": 5.75
+   }
+  },
+  {
+   "venue": "Upside",
+   "title": "Sundance Art Week Edition",
+   "date": "2026-12-06",
+   "time": "16:00",
+   "url": "https://dice.fm/event/6b0ece552656dc0001cc597c",
+   "type": "concert"
+  },
+  {
+   "venue": "73 West Flagler Street",
+   "title": "Club Space Presents: GOLFOS Open Air",
+   "date": "2026-12-06",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6a970c283a93450001418f1b",
+   "type": "concert"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Max Amini: Live in Fort Lauderdale!",
+   "date": "2026-12-06",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/max-amini-live-in-fort-lauderdale-ft-lauderdale-florida-12-06-2026/event/0D006514963F5B01",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:25:47.026Z",
+    "from": 249.88
+   }
+  },
+  {
+   "venue": "Edge",
+   "title": "Mixmag vs Overtones (Art Week 2026 Edition)",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6a70e3a38667bd0001426d4a",
+   "type": "concert"
+  },
+  {
+   "venue": "Hard Rock Stadium",
+   "title": "The R&B Tour - Starring Usher Raymond & Chris Brown",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-rb-tour-starring-usher-raymond-miami-florida-12-06-2026/event/0D00648DDDC3CC13",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-11T17:20:18.526Z"
+  },
+  {
+   "venue": "Sable",
+   "title": "Sable x Kaluki: Art Week Miami",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aeced4e59b333000174c04a",
+   "type": "concert"
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "RAWAYANA - ¿Dónde es el after? World Tour",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/rawayana-donde-es-el-after-world-miami-florida-12-06-2026/event/0D006471A8AEA4EB",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:26:16.845Z",
+    "from": 167.05
+   }
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "Russell Peters: Live",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/russell-peters-live-hollywood-florida-12-06-2026/event/0D006521AD1A7995",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:04:01.298Z",
+    "from": 55.75
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Max Amini: Live in Fort Lauderdale!",
+   "date": "2026-12-06",
+   "time": "21:30:00",
+   "url": "https://www.ticketmaster.com/max-amini-live-in-fort-lauderdale-ft-lauderdale-florida-12-06-2026/event/0D00655DD3B79D4D",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:26:57.263Z",
+    "from": 27.38
+   }
+  },
+  {
+   "venue": "Kemistry",
+   "title": "Smoakland: Cyclops Cove AFTER-PARTY",
+   "date": "2026-12-06",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af2fd6c961e290001bf9087",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Basel: Damian Lazarus, Danny Daze, & more",
+   "date": "2026-12-06",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ab448eab6c65c00012abd8a",
+   "type": "concert"
+  },
+  {
+   "venue": "Factory Town",
+   "title": "Factory Basel 2026 (Sunday Pass)",
+   "date": "2026-12-06",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ab5a8633fd3b20001e06e58",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "30+ Hour Space Basel Closing Party",
+   "date": "2026-12-06",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6ace5f28c629dc00013339ff",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Knight Club: MCR-T + Mija (Floyd Basel 2026)",
+   "date": "2026-12-06",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aa064da79036d0001631490",
+   "type": "concert"
   }
  ]
 }
