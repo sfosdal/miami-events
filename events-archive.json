@@ -5439,6 +5439,28 @@
    "time": "23:00",
    "url": "https://dice.fm/event/6aa064da79036d0001631490",
    "type": "concert"
+  },
+  {
+   "venue": "FPL Solar Amphitheater",
+   "title": "TConnect Mobile Office",
+   "date": "2026-12-08",
+   "time": "09:00",
+   "url": "https://www.bayfrontparkmiami.com/events/tconnect-mobile-office",
+   "type": "concert"
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "Florida Panthers vs. Boston Bruins",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.amerantbankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SN",
+     "SCRIPPS"
+    ]
+   }
   }
  ]
 }
