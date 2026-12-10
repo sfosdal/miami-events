@@ -19,8 +19,8 @@
   "https://www.amerantbankarena.com/events/detail/pbr-2027": "2026-12-08",
   "https://www.arshtcenter.org/calendar/": "2026-12-08",
   "https://www.bayfrontparkmiami.com/events/": "2026-12-08",
-  "https://www.bayfrontparkmiami.com/events/miami-dda-1one": "2026-12-07",
-  "https://www.bayfrontparkmiami.com/events/miami-dda-holiday-toy-giveaway": "2026-12-07",
+  "https://www.bayfrontparkmiami.com/events/miami-dda-1one": "2026-12-10",
+  "https://www.bayfrontparkmiami.com/events/miami-dda-holiday-toy-giveaway": "2026-12-10",
   "https://www.bayfrontparkmiami.com/events/moc-holiday-boat-parade": "2026-12-09",
   "https://www.bayfrontparkmiami.com/events/the-countdown-miami-2027": "2026-12-09",
   "https://www.browardcenter.org/events": "2026-12-08",
@@ -28,9 +28,9 @@
   "https://www.fillmoremb.com/": "2026-12-08",
   "https://www.hardrockstadium.com/events/": "2026-12-08",
   "https://www.intermiamicf.com/nu-stadium/": "2026-12-08",
-  "https://www.jointherevolution.net/concerts/": "2026-12-07",
-  "https://www.jointherevolution.net/concerts/fang-club-presents-the-4th-annual-vampyre-ball/": "2026-12-07",
-  "https://www.jointherevolution.net/concerts/new-years-eve-2026-at-revolution-stache/": "2026-12-07",
+  "https://www.jointherevolution.net/concerts/": "2026-12-10",
+  "https://www.jointherevolution.net/concerts/fang-club-presents-the-4th-annual-vampyre-ball/": "2026-12-10",
+  "https://www.jointherevolution.net/concerts/new-years-eve-2026-at-revolution-stache/": "2026-12-10",
   "https://www.jolenesoundroom.com/miami/": "2026-12-08",
   "https://www.kaseyacenter.com/events": "2026-12-08",
   "https://www.kaseyacenter.com/events/detail/america-business-forum-1": "2026-12-08",
@@ -38,7 +38,8 @@
   "https://www.pompanobeacharts.org/events/joe-russos-almost-dead": "2026-12-08",
   "https://www.pompanobeacharts.org/pompano-beach-amphitheater": "2026-12-08",
   "https://www.theamppompano.org/": "2026-12-08",
-  "https://www.thetripmiami.com": "2026-12-08"
+  "https://www.thetripmiami.com": "2026-12-08",
+  "https://www.watscocenter.com/events": "2026-12-10"
  },
  "guard": {
   "http://www.factorytown.com": "2026-12-09",
@@ -73,7 +74,7 @@
   "https://www.nba.com/heat/schedule": "2026-12-09",
   "https://www.nhl.com/panthers/schedule": "2026-12-09",
   "https://www.pompanobeacharts.org/pompano-beach-amphitheater": "2026-12-09",
-  "https://www.theamppompano.org/": "2026-12-06",
+  "https://www.theamppompano.org/": "2026-12-10",
   "https://www.thetripmiami.com": "2026-12-09",
   "https://zeyzeymiami.com/": "2026-12-09"
  }

@@ -5461,6 +5461,22 @@
      "SCRIPPS"
     ]
    }
+  },
+  {
+   "venue": "Revolution Live",
+   "title": "Secondhand Serenade",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://www.jointherevolution.net/concerts/secondhand-serenade/",
+   "type": "concert"
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Art Basel Recovery",
+   "date": "2026-12-09",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b06c422da2afa0001e90490",
+   "type": "concert"
   }
  ]
 }
