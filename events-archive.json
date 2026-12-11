@@ -5477,6 +5477,117 @@
    "time": "22:00",
    "url": "https://dice.fm/event/6b06c422da2afa0001e90490",
    "type": "concert"
+  },
+  {
+   "venue": "Kemistry",
+   "title": "The Comedy Bar: Lil' MO Mozzarella",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "url": "https://dice.fm/event/6ae2aaafbe58e900015200a4",
+   "end": "20:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "Florida Panthers vs. Pittsburgh Penguins",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.amerantbankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN",
+     "SN+"
+    ]
+   }
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Miami Heat vs. Cleveland Cavaliers",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/miami-heat-vs-cleveland-cavaliers-miami-florida-12-10-2026/event/0D00650C8EA73B5F",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T00:46:47.668Z",
+    "from": 15
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Outlander In Concert: Echoes Through the Highlands",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/outlander-in-concert-echoes-through-the-ft-lauderdale-florida-12-10-2026/event/0D006474B095CA79",
+   "type": "movie",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-09T02:50:32.394Z",
+    "from": 41.3
+   }
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "The Scars Foundation Celebrity Jam",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-scars-foundation-celebrity-jam-hollywood-florida-12-10-2026/event/0D006535AE9E639A",
+   "type": "arts",
+   "status": "cancelled",
+   "statusSince": "2026-10-31T05:10:18.252Z"
+  },
+  {
+   "venue": "Sable",
+   "title": "Nova Heaven Miracle Fundraiser",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6af72eaefd864c000199f5e4",
+   "type": "concert"
+  },
+  {
+   "venue": "Aire",
+   "title": "Aire: Gadi Mitrani, Solune, No worries, Eli David ( IL)",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b059366c7feac0001fe85e6",
+   "type": "concert"
+  },
+  {
+   "venue": "M2",
+   "title": "Off the Record Thursdays",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b12c9e6bc7c9300018cfee4",
+   "type": "concert"
+  },
+  {
+   "venue": "The Library Speakeasy",
+   "title": "Laughs at the Library Comedy Show",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6aa9bc6f1dc8c20001a41aea",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Secret Thursdays",
+   "date": "2026-12-10",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af440da44bec30001ddbc9c",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Forest Fires Radio",
+   "date": "2026-12-10",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ae0ea6918396c00010b34be",
+   "type": "concert"
   }
  ]
 }
