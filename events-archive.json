@@ -5588,6 +5588,163 @@
    "time": "22:00",
    "url": "https://dice.fm/event/6ae0ea6918396c00010b34be",
    "type": "concert"
+  },
+  {
+   "venue": "Kemistry",
+   "title": "The Comedy Bar: Lil' MO Mozzarella",
+   "date": "2026-12-11",
+   "time": "18:30",
+   "url": "https://dice.fm/event/6ae2aad4be58e90001c741d6",
+   "end": "20:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Revolution Live",
+   "title": "American Football",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://www.jointherevolution.net/concerts/american-football-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "http://www.arshtcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "BKFC 97",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/bkfc-97-hollywood-florida-12-11-2026/event/0D00652BC2F00DB4",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:43:42.890Z",
+    "from": 72.2
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Ali Siddiq: The Custom Fit Tour",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/ali-siddiq-the-custom-fit-tour-ft-lauderdale-florida-12-11-2026/event/0D0064D294035922",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:44:03.030Z",
+    "from": 178.2
+   }
+  },
+  {
+   "venue": "South Beach Brewing Company",
+   "title": "Sillies on South Beach Comedy Show",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aa9bb9ca469040001eb6e5f",
+   "end": "22:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Upside",
+   "title": "Victoria Whynot",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6ae26ca5f3fab600017bfeae",
+   "type": "concert"
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "DAVI [Bedrock Records/Crosstown Rebels]",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ac675ea347f8b0001f1b2e0",
+   "type": "concert"
+  },
+  {
+   "venue": "Kemistry",
+   "title": "MOKAI",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b0f5a9e2e1d0e0001322895",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Archie Hamilton",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af1fa17b839de000132f36b",
+   "type": "concert"
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "YULETIED ft. Nick Stracener",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b10e174e9be3a00012694a0",
+   "type": "concert"
+  },
+  {
+   "venue": "South Beach Brewing Company",
+   "title": "Sillies on South Beach Comedy Show",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ac322802aefc50001e837da",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Sable",
+   "title": "Echoes: Tim Engelhardt + Eskuche",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b047b6b3568c40001bd42a9",
+   "type": "concert"
+  },
+  {
+   "venue": "M2",
+   "title": "M2 Back Room: Pitch Park",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af2681638f2800001ce009d",
+   "type": "concert"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Ali Siddiq: The Custom Fit Tour",
+   "date": "2026-12-11",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/ali-siddiq-the-custom-fit-tour-ft-lauderdale-florida-12-11-2026/event/0D00655D940C42D4",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:44:25.713Z",
+    "from": 53.1
+   }
+  },
+  {
+   "venue": "Club Space",
+   "title": "Marco Carola + Silvie Loto",
+   "date": "2026-12-11",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea1d9d1b1d7a0001c28ab0",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Differ & Friends",
+   "date": "2026-12-11",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea02f973dd3500015ff82f",
+   "type": "concert"
   }
  ]
 }
