@@ -5745,6 +5745,243 @@
    "time": "23:00",
    "url": "https://dice.fm/event/6aea02f973dd3500015ff82f",
    "type": "concert"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Sensory-Inclusive: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-12",
+   "time": "13:30:00",
+   "url": "https://www.ticketmaster.com/sensoryinclusive-roald-dahls-charlie-and-the-ft-lauderdale-florida-12-12-2026/event/0D0064D0CEE7907B",
+   "type": "arts"
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "http://www.arshtcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Fillmore Miami Beach",
+   "title": "Armour Dance Theatre Presents: The Nutcracker Ballet",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/armour-dance-theatre-presents-the-nutcracker-miami-beach-florida-12-12-2026/event/0D006542CD0C635B",
+   "type": "arts"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Vienna Light Orchestra Christmas Tour 2026",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/vienna-light-orchestra-christmas-tour-2026-ft-lauderdale-florida-12-12-2026/event/0D0064C1A65C8222",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:46:03.384Z",
+    "from": 63.97
+   }
+  },
+  {
+   "venue": "Kemistry",
+   "title": "The Comedy Bar: Lil' MO Mozzarella",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6ae2ab048294f2000133a181",
+   "end": "20:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "http://www.arshtcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Fillmore Miami Beach",
+   "title": "Armour Dance Theatre Presents: The Nutcracker Ballet",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/armour-dance-theatre-presents-the-nutcracker-miami-beach-florida-12-12-2026/event/0D006542CD13637D",
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:46:23.555Z",
+    "from": 31.6
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Vienna Light Orchestra Christmas Tour 2026",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/vienna-light-orchestra-christmas-tour-2026-ft-lauderdale-florida-12-12-2026/event/0D0064A4DE66F550",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:46:43.767Z",
+    "from": 63.97
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-12-2026/event/0D006437B440CC9D",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:47:03.807Z",
+    "from": 96.76
+   }
+  },
+  {
+   "venue": "Kemistry",
+   "title": "The Comedy Bar: Lil' MO Mozzarella",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ae2ab5d0263c10001e98991",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "Janet Jackson",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.amerantbankarena.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "Havasi Symphonic: Journey of Wonders: Finding the Holiday Spirit",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/havasi-symphonic-journey-of-wonders-finding-hollywood-florida-12-12-2026/event/0D006530CFE8F383",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-08T21:57:28.835Z",
+    "from": 82.5
+   }
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Miami Heat vs. New York Knicks",
+   "date": "2026-12-12",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/miami-heat-vs-new-york-knicks-miami-florida-12-12-2026/event/0D00650C881532B0",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ABC"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:47:23.928Z",
+    "from": 132.84
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Revolution Live",
+   "title": "Fang Club Presents The 4th Annual Vampyre Ball",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://www.jointherevolution.net/concerts/fang-club-presents-the-4th-annual-vampyre-ball/",
+   "type": "concert"
+  },
+  {
+   "venue": "Upside",
+   "title": "James Wyler",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6afefa31b838300001c365f3",
+   "type": "concert"
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Roderic [Dafne Records]",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aea089b8723ec0001fbccc7",
+   "type": "concert"
+  },
+  {
+   "venue": "Kemistry",
+   "title": "Carlo Vieux: Live Performance",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b0f5cae2e1d0e000133ccb9",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Satoshie Tomiie",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aecdfde59b33300013afd8c",
+   "type": "concert"
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "UNWRAPPED ft. Mohammad",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b10e2325e12ec000187b85d",
+   "type": "concert"
+  },
+  {
+   "venue": "Sable",
+   "title": "Green Velvet + Justin Martin",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6afb3e0f61503f0001e77543",
+   "type": "concert"
+  },
+  {
+   "venue": "Tomorrowland",
+   "title": "MOVE",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6afe25d6c79cbc00014d5121",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Max Styler + Emanuel Satie",
+   "date": "2026-12-12",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea1dc47426be0001570e63",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Sagittarius Soirée: Mareux, Curses (live) & More",
+   "date": "2026-12-12",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6ac7e104051f140001741eed",
+   "type": "concert"
+  },
+  {
+   "venue": "The Trip",
+   "title": "Polovich",
+   "date": "2026-12-12",
+   "time": "23:45",
+   "url": "https://dice.fm/event/6b0ec950e79a210001949a44",
+   "type": "concert"
   }
  ]
 }
