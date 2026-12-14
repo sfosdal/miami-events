@@ -5982,6 +5982,150 @@
    "time": "23:45",
    "url": "https://dice.fm/event/6b0ec950e79a210001949a44",
    "type": "concert"
+  },
+  {
+   "venue": "Hard Rock Stadium",
+   "title": "Miami Dolphins v Chicago Bears",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/miami-dolphins-v-chicago-bears-miami-florida-12-13-2026/event/0D00646CE5691310",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CBS"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:05:57.393Z",
+    "from": 243.95
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Kaseya Center All-Access Tour",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.universe.com/events/kaseya-center-all-access-tour-tickets-J2H8C4?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "FPL Solar Amphitheater",
+   "title": "Miami DDA Holiday Toy Giveaway",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://www.bayfrontparkmiami.com/events/miami-dda-holiday-toy-giveaway",
+   "type": "concert"
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Kaseya Center All-Access Tour",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.universe.com/events/kaseya-center-all-access-tour-tickets-J2H8C4?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-13-2026/event/0D006437B445CCB1",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:06:17.563Z",
+    "from": 96.76
+   }
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Kaseya Center All-Access Tour",
+   "date": "2026-12-13",
+   "time": "15:00:00",
+   "url": "https://www.universe.com/events/kaseya-center-all-access-tour-tickets-J2H8C4?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Upside",
+   "title": "Sundance with Eelke Kliejn Live",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "url": "https://dice.fm/event/6aa85904ff46e900012fb61d",
+   "type": "concert"
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Kaseya Center All-Access Tour",
+   "date": "2026-12-13",
+   "time": "16:00:00",
+   "url": "https://www.universe.com/events/kaseya-center-all-access-tour-tickets-J2H8C4?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "John Mulaney",
+   "date": "2026-12-13",
+   "time": "19:00:00",
+   "url": "http://www.arshtcenter.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Kenny G - The Miracles Holiday And Hits Tour",
+   "date": "2026-12-13",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/kenny-g-the-miracles-holiday-and-ft-lauderdale-florida-12-13-2026/event/0D006519A5295803",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:06:37.663Z",
+    "from": 46.61
+   }
+  },
+  {
+   "venue": "Aire",
+   "title": "Humans Alike Sundays",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6a70e3b9b3e31c00019a43fe",
+   "type": "concert"
+  },
+  {
+   "venue": "The Fillmore Miami Beach",
+   "title": "Alicia Villarreal - Bendita Locura Tour 2026",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/alicia-villarreal-bendita-locura-tour-2026-miami-beach-florida-12-13-2026/event/0D0064CD8EE25E70",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-13T01:21:25.984Z"
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "Jason Bonham's Led Zeppelin Evening",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/jason-bonhams-led-zeppelin-evening-hollywood-florida-12-13-2026/event/0D00652501D70DE4",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:07:17.944Z",
+    "from": 60.9
+   }
+  },
+  {
+   "venue": "Club Space",
+   "title": "Thunderpony's Saloon presents All Night Royal Rumble",
+   "date": "2026-12-13",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea031485f24b0001343ecc",
+   "type": "concert"
   }
  ]
 }
