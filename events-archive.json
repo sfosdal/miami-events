@@ -6126,6 +6126,28 @@
    "time": "23:00",
    "url": "https://dice.fm/event/6aea031485f24b0001343ecc",
    "type": "concert"
+  },
+  {
+   "venue": "James L. Knight Center",
+   "title": "IBA Bare Knuckle 7",
+   "date": "2026-12-14",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/iba-bare-knuckle-7-miami-florida-12-14-2026/event/0D0065788F65301A",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-14T01:08:55.183Z",
+    "from": 56.35
+   }
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "World Team Tennis: Toronto North at Florida Flamingos",
+   "date": "2026-12-14",
+   "time": "19:00:00",
+   "url": "https://www.amerantbankarena.com/events",
+   "type": "sports"
   }
  ]
 }
