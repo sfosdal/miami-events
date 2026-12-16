@@ -6148,6 +6148,46 @@
    "time": "19:00:00",
    "url": "https://www.amerantbankarena.com/events",
    "type": "sports"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Charlie and the Chocolate Factory - Smart Stage",
+   "date": "2026-12-15",
+   "time": "11:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-charlie-and-ft-lauderdale-florida-12-15-2026/event/0D0064B2AECC759C",
+   "type": "arts"
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "World Team Tennis: New York Empire at Florida Flamingos",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://www.amerantbankarena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-15-2026/event/0D006437B449CCC1",
+   "type": "arts",
+   "status": "cancelled",
+   "statusSince": "2026-10-26T20:46:06.697Z"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-15",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-15-2026/event/0D00651BD7A2AD85",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:10:52.860Z",
+    "from": 55.05
+   }
   }
  ]
 }
