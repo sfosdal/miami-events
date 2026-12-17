@@ -6188,6 +6188,63 @@
     "checked": "2026-12-15T07:10:52.860Z",
     "from": 55.05
    }
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "America Business Forum",
+   "date": "2026-12-16",
+   "time": "10:00",
+   "url": "https://www.kaseyacenter.com/events/detail/america-business-forum-1",
+   "type": "sports"
+  },
+  {
+   "venue": "Watsco Center",
+   "title": "Miami Hurricanes Men's Basketball vs. Alcorn State Braves",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/miami-hurricanes-mens-basketball-vs-alcorn-coral-gables-florida-12-16-2026/event/0D0065478FBB4A1B",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ACCNX"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:15:19.815Z",
+    "from": 11.5
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-16-2026/event/0D006437B44ECCD3",
+   "type": "arts"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-16-2026/event/0D00651BD7A9AD9B",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:15:59.961Z",
+    "from": 55.05
+   }
+  },
+  {
+   "venue": "The Fillmore Miami Beach",
+   "title": "Jodeci - 35th Anniversary Tour of Forever My Lady",
+   "date": "2026-12-16",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-miami-beach-florida-12-16-2026/event/0D0064F5FAACB717",
+   "type": "concert"
   }
  ]
 }
