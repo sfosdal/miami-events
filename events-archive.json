@@ -6245,6 +6245,110 @@
    "time": "20:00:00",
    "url": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-miami-beach-florida-12-16-2026/event/0D0064F5FAACB717",
    "type": "concert"
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "http://www.arshtcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "James L. Knight Center",
+   "title": "Somerset Academy SoMi - The Claus Cup: A World of Holiday Magic",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/somerset-academy-somi-the-claus-cup-miami-florida-12-17-2026/event/0D00658299EF6035",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-16T01:16:17.627Z",
+    "from": 46.85
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-17-2026/event/0D006437B453CCE3",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:24:03.025Z",
+    "from": 91.45
+   }
+  },
+  {
+   "venue": "Revolution Live",
+   "title": "🎶🎄 Old School 4 Life Presents: Old School Vinyl – Holiday Edition! 🎄🎶",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://www.universe.com/events/old-school-4-life-presents-old-school-vinyl-holiday-edition-tickets-F7NQ2W?ref=ticketmaster"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-17-2026/event/0D00651BD7B1ADAE",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:24:23.213Z",
+    "from": 55.05
+   }
+  },
+  {
+   "venue": "Hard Rock Live",
+   "title": "Chelsea Handler: The High And Mighty Tour",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/chelsea-handler-the-high-and-mighty-hollywood-florida-12-17-2026/event/0D00650CB64B727C",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T16:48:00.052Z",
+    "from": 94.85
+   }
+  },
+  {
+   "venue": "Aire",
+   "title": "Marchik, DMeyer, Marie Posa, Shikari",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b0776f36497b5000113c4af",
+   "type": "concert"
+  },
+  {
+   "venue": "M2",
+   "title": "Off the Record Thursdays",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b12ca3482f23b00014ef81c",
+   "type": "concert"
+  },
+  {
+   "venue": "The Library Speakeasy",
+   "title": "Laughs at the Library Comedy Show",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6aa9bc09a263e0000107260f",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Secret Thursdays",
+   "date": "2026-12-17",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aff1bc341b1cb000104305f",
+   "type": "concert"
   }
  ]
 }
