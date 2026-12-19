@@ -6349,6 +6349,175 @@
    "time": "22:00",
    "url": "https://dice.fm/event/6aff1bc341b1cb000104305f",
    "type": "concert"
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "http://www.arshtcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/sunrise-florida-amerant-bank-arena-2026-12-18-7-pm/concert/18410573",
+   "type": "concert"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-18-2026/event/0D006437B458CCF6",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:32:44.768Z",
+    "from": 91.45
+   }
+  },
+  {
+   "venue": "South Beach Brewing Company",
+   "title": "Sillies on South Beach Comedy Show",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aa9bb9aa4690400018e3339",
+   "end": "22:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Miami Heat vs. LA Clippers",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/miami-heat-vs-la-clippers-miami-florida-12-18-2026/event/0D00650C8D3438B8",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ClipperVision"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T17:14:17.238Z",
+    "from": 39.36
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-18-2026/event/0D00651BD7B5ADC2",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:33:04.907Z",
+    "from": 61
+   }
+  },
+  {
+   "venue": "Upside",
+   "title": "Monkey Safari",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6af5bb083476740001d99769",
+   "type": "concert"
+  },
+  {
+   "venue": "Revolution Live",
+   "title": "Club 90s Presents: Glee Night",
+   "date": "2026-12-18",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/club-90s-presents-glee-night-ft-lauderdale-florida-12-18-2026/event/0D00654DF166D7C7",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 1090,
+    "resale": 6,
+    "checked": "2026-12-15T07:33:08.051Z",
+    "from": 15
+   }
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Pippi Ciez [All Day I Dream]",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6aea11325c15a40001c630bc",
+   "type": "concert"
+  },
+  {
+   "venue": "Kemistry",
+   "title": "The Resistance",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6a6267e25c999a000109f8ae",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Generous B, Baby Bass, & Ben Roberts",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b0723fcc475220001953935",
+   "type": "concert"
+  },
+  {
+   "venue": "Eagle Wilton Manors",
+   "title": "Sleigh Daddy ft. Drew G",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b10e34c0a36e600011ba0ae",
+   "type": "concert"
+  },
+  {
+   "venue": "South Beach Brewing Company",
+   "title": "Sillies on South Beach Comedy Show",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6ac322822aefc5000150b6ea",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "M2",
+   "title": "M2 Back Room: Pitch Park",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af26963dbec6c0001b02436",
+   "type": "concert"
+  },
+  {
+   "venue": "Fooq's",
+   "title": "Un_Mute presents Liquid Earth",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6b0a38d86163490001d42261",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Sidepiece + Westend",
+   "date": "2026-12-18",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea1d431652850001b21949",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "KinAhau All Night Long",
+   "date": "2026-12-18",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6ae22470c173cf000152ed75",
+   "type": "concert"
   }
  ]
 }
