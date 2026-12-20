@@ -6518,6 +6518,250 @@
    "time": "23:00",
    "url": "https://dice.fm/event/6ae22470c173cf000152ed75",
    "type": "concert"
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "Florida Panthers vs. Calgary Flames",
+   "date": "2026-12-19",
+   "time": "13:00:00",
+   "url": "https://www.amerantbankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NHLN",
+     "SN",
+     "SCRIPPS"
+    ]
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-19",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-19-2026/event/0D006437B45CCD06",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-18T22:30:47.206Z",
+    "from": 91.45
+   }
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "http://www.arshtcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-19-2026/event/0D00651BD7BAADCD",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-18T22:31:07.373Z",
+    "from": 61
+   }
+  },
+  {
+   "venue": "FPL Solar Amphitheater",
+   "title": "MOC Holiday Boat Parade",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "url": "https://www.bayfrontparkmiami.com/events/moc-holiday-boat-parade",
+   "type": "concert"
+  },
+  {
+   "venue": "Revolution Live",
+   "title": "Emo Christmas",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://www.jointherevolution.net/concerts/emo-christmas/",
+   "type": "concert"
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "http://www.arshtcenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-19-2026/event/0D006437B461CD13",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-18T22:31:27.425Z",
+    "from": 96.76
+   }
+  },
+  {
+   "venue": "Hard Rock Stadium",
+   "title": "CFP Round 1: Miami Hurricanes Football v Texas Tech Red Raiders",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/cfp-round-1-miami-hurricanes-football-miami-florida-12-19-2026/event/0D006579761F2319",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "TNT"
+    ],
+    "radio": [
+     "ERADM"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-18T22:05:05.331Z",
+    "from": 77.35
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Kemistry",
+   "title": "Candyland : 30 Year Anniversary",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6a6261171e9f6e0001fe74da",
+   "type": "concert"
+  },
+  {
+   "venue": "Lost City Brewing Company",
+   "title": "Lost in Laughs Miami Comedy Show",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6af2a3de65b15500017e747e",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "James L. Knight Center",
+   "title": "David Bisbal - Tour Eternos 2026",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/david-bisbal-tour-eternos-2026-miami-florida-12-19-2026/event/0D0064BCAAC719A6",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-18T22:31:49.726Z",
+    "from": 38.3
+   }
+  },
+  {
+   "venue": "The Fillmore Miami Beach",
+   "title": "R&B Only Live - Miami, FL",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.universe.com/events/r-b-only-live-miami-fl-tickets-RM1JY5?ref=ticketmaster",
+   "type": "concert"
+  },
+  {
+   "venue": "The Fillmore Miami Beach",
+   "title": "R&B Only Live (18+)",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://miami.rnbonly.com/?ref=rbolmiami121926-calendar&utm_source=calendar&utm_medium=site&utm_campaign=RBOL-MIAMI-121926",
+   "type": "concert"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-19-2026/event/0D00651BD7BEADD7",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-18T22:32:09.896Z",
+    "from": 61
+   }
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Ryan Castro Presents: Los Chorros Con Richy Tour",
+   "date": "2026-12-19",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/ryan-castro-presents-los-chorros-con-miami-florida-12-19-2026/event/0D00653713DFF955",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T00:18:25.076Z",
+    "from": 59.63
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Upside",
+   "title": "DOSEM",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6ac63cc52496b60001d656a6",
+   "type": "concert"
+  },
+  {
+   "venue": "Timbr",
+   "title": "2AM, A Toxic R&B Party Edition 002",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b04b3533568c400010184bf",
+   "type": "concert"
+  },
+  {
+   "venue": "Do Not Sit On The Furniture",
+   "title": "Betical",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af44476d1de640001e0589d",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Mano Le Tough",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6af7733ee0351200015bffd9",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "(A-Z) Arodes + Chris Avantgarde + Genesi + Jørd + Layla Benitez",
+   "date": "2026-12-19",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea20f485f24b0001ab78a6",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "San Pacho",
+   "date": "2026-12-19",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea032f2c05400001df7dfc",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Midnight Service",
+   "date": "2026-12-19",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6aea037c73dd350001f850dd",
+   "type": "concert"
   }
  ]
 }
