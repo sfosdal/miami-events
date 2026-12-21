@@ -6762,6 +6762,139 @@
    "time": "23:00",
    "url": "https://dice.fm/event/6aea037c73dd350001f850dd",
    "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Race To Space",
+   "date": "2026-12-20",
+   "time": "07:00",
+   "url": "https://dice.fm/event/6b05dbbafd16af00015acf39",
+   "end": "11:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-20",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-20-2026/event/0D00651BD7C3ADDB",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:47:28.303Z",
+    "from": 61
+   }
+  },
+  {
+   "venue": "Watsco Center",
+   "title": "Miami Hurricanes Women's Basketball vs. Morgan State Bears",
+   "date": "2026-12-20",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/miami-hurricanes-womens-basketball-vs-morgan-coral-gables-florida-12-20-2026/event/0D0065376D4A2A18",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:39:05.289Z",
+    "from": 5.75
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+   "date": "2026-12-20",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-20-2026/event/0D006437B466CD22",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:48:08.545Z",
+    "from": 96.76
+   }
+  },
+  {
+   "venue": "Upside",
+   "title": "Sundance with Ede",
+   "date": "2026-12-20",
+   "time": "16:00",
+   "url": "https://dice.fm/event/6b0a599c85e57b0001be5124",
+   "type": "concert"
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Miami Heat vs. Sacramento Kings (Peanuts Night)",
+   "date": "2026-12-20",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/miami-heat-vs-sacramento-kings-peanuts-miami-florida-12-20-2026/event/0D00650C8EA23B5D",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:39:45.431Z",
+    "from": 23
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Peanuts Night Lunch Cooler Bag: Heat vs. Kings",
+   "date": "2026-12-20",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/peanuts-night-lunch-cooler-bag-heat-miami-florida-12-20-2026/event/0D00658CF3CF8AA9",
+   "tickets": {
+    "box": 65,
+    "resale": 0,
+    "checked": "2026-12-19T21:39:42.090Z",
+    "from": 30
+   }
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-20",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-20-2026/event/0D00651BD7C9ADE1",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:40:05.669Z",
+    "from": 55.05
+   }
+  },
+  {
+   "venue": "Adrienne Arsht Center",
+   "title": "The Tenors",
+   "date": "2026-12-20",
+   "time": "19:30:00",
+   "url": "http://www.arshtcenter.org",
+   "type": "concert"
+  },
+  {
+   "venue": "Aire",
+   "title": "Humans Alike Sundays",
+   "date": "2026-12-20",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6a70e3d26c405f0001d61006",
+   "type": "concert"
+  },
+  {
+   "venue": "Jolene Sound Room",
+   "title": "Jimi Jules",
+   "date": "2026-12-20",
+   "time": "22:00",
+   "url": "https://dice.fm/event/6afdfe1e2d0125000139cc10",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Space",
+   "title": "Risqué: Yung Omz",
+   "date": "2026-12-20",
+   "time": "23:00",
+   "url": "https://dice.fm/event/6ae219d6be58e900015632e5",
+   "type": "concert"
   }
  ]
 }
