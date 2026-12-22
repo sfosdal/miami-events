@@ -6895,6 +6895,68 @@
    "time": "23:00",
    "url": "https://dice.fm/event/6ae219d6be58e900015632e5",
    "type": "concert"
+  },
+  {
+   "venue": "Watsco Center",
+   "title": "Miami Hurricanes Men's Basketball vs. USC Upstate Spartans",
+   "date": "2026-12-21",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/miami-hurricanes-mens-basketball-vs-usc-coral-gables-florida-12-21-2026/event/0D0065478FBD4A1F",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ACCNX"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:54:46.703Z",
+    "from": 11.5
+   }
+  },
+  {
+   "venue": "Amerant Bank Arena",
+   "title": "Florida Panthers vs. St. Louis Blues",
+   "date": "2026-12-21",
+   "time": "19:00:00",
+   "url": "https://www.amerantbankarena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "TVAS",
+     "SCRIPPS"
+    ]
+   }
+  },
+  {
+   "venue": "Kaseya Center",
+   "title": "Miami Heat vs. Chicago Bulls",
+   "date": "2026-12-21",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/miami-heat-vs-chicago-bulls-miami-florida-12-21-2026/event/0D00650C8D2F38AE",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:55:06.804Z",
+    "from": 38.13
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Broward Center",
+   "title": "Death Becomes Her (Touring)",
+   "date": "2026-12-21",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/death-becomes-her-touring-ft-lauderdale-florida-12-21-2026/event/0D00651BD7CDADE8",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:55:27.037Z",
+    "from": 55.05
+   }
   }
  ]
 }
